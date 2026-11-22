@@ -1,6 +1,6 @@
 ---
 title: "Passagierfahrten"
-featured_image: "../hero-image.jpeg"
+featured_image: "hero-image.jpeg"
 ---
 
 Unser Heissluftballon bietet Platz für max. 2 Passagiere. Unsere Piloten verfügen aber auch über grössere Ballone mit bis zu 8 Plätzen.
