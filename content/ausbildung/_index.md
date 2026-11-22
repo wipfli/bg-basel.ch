@@ -1,6 +1,6 @@
 ---
 title: "Ausbildung"
-featured_image: "../hero-image.jpeg"
+featured_image: "hero-image.jpeg"
 ---
 
 ## SCHNUPPERFAHRT

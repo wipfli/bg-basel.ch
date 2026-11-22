@@ -1,6 +1,6 @@
 ---
 title: "Kontakt"
-featured_image: "../hero-image.jpeg"
+featured_image: "hero-image.jpeg"
 ---
 
 # So finden Sie uns

@@ -1,6 +1,6 @@
 ---
 title: "Modellballon"
-featured_image: "../hero-image.jpeg"
+featured_image: "hero-image.jpeg"
 ---
 
 Faszinieren Dich Heissluftballone? Hast Du Freude am Nähen und Basteln und möchtest Du selber einen Heissluftballon bauen? Dann sind Modellballone genau das richtige für Dich.
