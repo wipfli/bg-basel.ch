@@ -1,0 +1,20 @@
+### Hugo build output ###
+public/
+resources/_gen/
+.hugo_build.lock
+
+### Temp/editor files ###
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+### Node (only if you add npm tooling later) ###
+node_modules/
+package-lock.json
+
+### Local env / editor dirs ###
+.env
+.idea/
+.vscode/
